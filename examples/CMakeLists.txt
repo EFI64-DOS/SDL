@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22)
+project(SDLExample C)
+find_package(SDL3 CONFIG REQUIRED)
+add_executable(SDLTEST.EXE main.c)
+target_link_libraries(SDLTEST.EXE PRIVATE SDL3::SDL3)
